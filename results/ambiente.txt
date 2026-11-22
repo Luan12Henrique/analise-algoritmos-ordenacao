@@ -1,0 +1,7 @@
+Sistema operacional: Windows 11 10.0 (amd64)
+Java: 25.0.2 (Java HotSpot(TM) 64-Bit Server VM)
+Processadores logicos: 12
+Memoria maxima da JVM: 4018 MB
+Processador: Intel Core i5-1345U
+Memoria RAM total: 16 GB
+Condicoes: apenas o PowerShell aberto durante a execucao
